@@ -155,7 +155,11 @@ Welcome to the hello-world wiki!
                            <label><b>Date-</b></label>
                            <input type="date" name=""/></br></br>
                            
-                           <button>Submit</button>
+                           <button>Submit</button></br></br>
+
+<footer>
+©2018 Designed by Waleyziny
+</footer>
                       
                       
                       
