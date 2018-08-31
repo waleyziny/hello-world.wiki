@@ -1,0 +1,167 @@
+Welcome to the hello-world wiki!
+>
+<html>
+    <head>
+         <title>ism</title>
+    </head>
+          <body>
+                <form>
+                     <fieldset >
+                     <legend align="center"><b>Code Lagos Out of school</b></legend>
+                      
+                      <label><b>Surname-</b></label>
+                      <input type="text" name="">
+                      
+                      <label><b>Firstname-</b></label>
+                      <input type="text" name=""/></br></br>
+                      
+                      <label><b>E-mail-</b></label>
+                      <input type="E-mail" name=""/>
+                      
+                      <label><b>Phone-</b></label>
+                      <input type="number" name=""/></br></br>
+                      
+                      <label><b>Sex-</b></label>
+                      <input type="radio" name="sex"/>Male
+                      <input type="radio" name="sex"/>Female
+                      
+                      <label><b>Age-</b></label>
+                      <input type="radio" name=""/>16-24
+                      <input type="radio" name=""/>25-30
+                      <input type="radio" name=""/>31-40
+                      <input type="radio" name=""/>41-50
+                      <input type="radio" name=""/>50 and above</br></br>
+                      
+                      <label><b>Academic Qualification-</b></label>
+                      <input type="checkbox" name=""/>SSCE
+                      <input type="checkbox" name=""/>OND
+                      <input type="checkbox" name=""/>ND/BSc
+                      <input type="checkbox" name=""/>MSc/MBA
+                      <input type="checkbox" name=""/>Others
+                      
+                      <table>
+                           <tr>
+                           <th>Preferred coding center</th>
+                           <th>1st Choice</th>
+                           <th>2nd Choice</th>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Herbert Macaulay, Yaba</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+
+                           <tr>
+                           <td>Ikeja Secretariat Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Isolo Public Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Henry Carr Public Library Agege</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Borno Library Mile 2</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Epe Divisional Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Ilupeju Public Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Ikorodu Division Public Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Ipaja Public Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Tolu Public Library Ajegunle</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Meiran Public Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Badagry Public Library</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                           
+                           
+                           <tr>
+                           <td>Ikeja Youth Center</td>
+                           <td><input type="checkbox" name=""/>
+                           <td><input type="checkbox" name=""/>
+                           </tr>
+                    </table></br></br>
+                           
+                           <label><b>Preferred Training Hours-</b></label>
+                           <input type="radio" name=""/>9:00am-10:30am
+                           <input type="radio" name=""/>11:00am-12:30pm
+                           <input type="radio" name=""/>1:00pm-2:30pm
+                           <input type="radio" name=""/>3:00pm-4:30pm</br></br>
+                      
+                           <label><b>Do you have a laptop?</b></label>
+                           <input type="radio" name=""/>Yes
+                           <input type="radio" name=""/>No</br></br>
+                           
+                           <span><input type="checkbox" name=""/></span>I agree to the terms and conditions of the programme.</br></br>
+                           
+                           <label><b>Signature-</b></label>
+                           <textarea width="50" height="20"></textarea>
+                           
+                           <label><b>Date-</b></label>
+                           <input type="date" name=""/></br></br>
+                           
+                           <button>Submit</button>
+                      
+                      
+                      
+                      
+                      
+                     </fieldset>
+               </form>
+          </body>
+</html>
